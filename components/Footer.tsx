@@ -24,27 +24,6 @@ export default function Footer() {
           >
             Vercel Edge Functions.
           </a>
-          <p className="mt-1 text-center text-xs font-normal leading-4 text-slate-400">
-            <a
-              href="https://imagetoexcelai.com/"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-slate-600 hover:underline transition underline-offset-2"
-            >
-              Image to Excel
-            </a>
-            <span className="mx-1.5" aria-hidden="true">
-              ·
-            </span>
-            <a
-              href="https://bankstatementconvertsai.com/"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-slate-600 hover:underline transition underline-offset-2"
-            >
-              Bank Statement Converter
-            </a>
-          </p>
         </div>
         <div className="flex justify-center sm:justify-end">
           <Link
